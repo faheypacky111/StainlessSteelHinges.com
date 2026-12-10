@@ -222,7 +222,7 @@ footer.site{border-top:1px solid var(--line);padding:52px 0 40px;color:var(--mut
   .nav-links a{padding:11px 0;width:100%}
   header.site .nav{position:relative}
   .toc ul{columns:1}
-  table.assay,table.spec{display:block;overflow-x:auto;white-space:nowrap}
+  table.spec,table.spec tbody,table.spec tr,table.spec td{display:block;width:100%;box-sizing:border-box}table.spec{overflow:visible;border:none;background:none;border-radius:0}table.spec thead{display:none}table.spec tr{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:0 0 12px;padding:6px 0}table.spec td{border:none!important;padding:6px 16px;white-space:normal;min-width:0}table.spec td:first-child{font-family:var(--serif);font-size:18px;color:var(--ink);padding-top:10px}table.spec td[data-label]::before{content:attr(data-label);display:block;font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}table.assay{display:block;overflow-x:auto;white-space:nowrap}
   .calcbox .row2{grid-template-columns:1fr}
   .calcbox .result{flex-direction:column;align-items:flex-start}
   .page-hero h1{max-width:none}
@@ -268,13 +268,7 @@ table.assay:focus-visible,table.spec:focus-visible{outline:2px solid var(--accen
 
 <div class="tldr"><p><strong>The rule:</strong> 2 hinges for doors up to 60&Prime; tall, 3 hinges from 60&Prime; to 90&Prime;, 4 hinges from 90&Prime; to 120&Prime;, plus one more for every additional 30&Prime;. Heavy or solid-core doors may need an extra hinge or a heavier hinge regardless of height.</p></div>
 <h2 id="the-height-rule">The height rule</h2>
-<table class="spec" tabindex="0">
-<tr><th>Door height</th><th>Hinges</th></tr>
-<tr><td>Up to 60&Prime;</td><td class="mono">2</td></tr>
-<tr><td>61&Prime; &ndash; 90&Prime;</td><td class="mono">3</td></tr>
-<tr><td>91&Prime; &ndash; 120&Prime;</td><td class="mono">4</td></tr>
-<tr><td>Each +30&Prime;</td><td class="mono">+1</td></tr>
-</table>
+<table class="spec"><thead><tr><th>Door height</th><th>Hinges</th></tr></thead><tbody><tr><td>Up to 60&Prime;</td><td class="mono" data-label="Hinges">2</td></tr><tr><td>61&Prime; &ndash; 90&Prime;</td><td class="mono" data-label="Hinges">3</td></tr><tr><td>91&Prime; &ndash; 120&Prime;</td><td class="mono" data-label="Hinges">4</td></tr><tr><td>Each +30&Prime;</td><td class="mono" data-label="Hinges">+1</td></tr></tbody></table>
 <p>Most standard 80&Prime; interior and exterior doors fall in the 3-hinge band. The third hinge sits centered between the top and bottom hinges.</p>
 <h2 id="when-to-add-a-hinge">When to add a hinge</h2>
 <p>Heft and use matter, not just height. For heavy solid-core, solid-wood, or oversized doors, move up to heavy-weight <a href="ball-bearing-hinges.html">ball-bearing hinges</a> first. Add a hinge beyond the height rule when the door is very heavy (200 lb or more) or is a commercial door that cycles all day. The extra hinge spreads the load and slows wear.</p>

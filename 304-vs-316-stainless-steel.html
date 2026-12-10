@@ -222,7 +222,7 @@ footer.site{border-top:1px solid var(--line);padding:52px 0 40px;color:var(--mut
   .nav-links a{padding:11px 0;width:100%}
   header.site .nav{position:relative}
   .toc ul{columns:1}
-  table.assay,table.spec{display:block;overflow-x:auto;white-space:nowrap}
+  table.spec,table.spec tbody,table.spec tr,table.spec td{display:block;width:100%;box-sizing:border-box}table.spec{overflow:visible;border:none;background:none;border-radius:0}table.spec thead{display:none}table.spec tr{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:0 0 12px;padding:6px 0}table.spec td{border:none!important;padding:6px 16px;white-space:normal;min-width:0}table.spec td:first-child{font-family:var(--serif);font-size:18px;color:var(--ink);padding-top:10px}table.spec td[data-label]::before{content:attr(data-label);display:block;font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}table.assay{display:block;overflow-x:auto;white-space:nowrap}
   .calcbox .row2{grid-template-columns:1fr}
   .calcbox .result{flex-direction:column;align-items:flex-start}
   .page-hero h1{max-width:none}
@@ -272,15 +272,7 @@ table.assay:focus-visible,table.spec:focus-visible{outline:2px solid var(--accen
 <p>Both 304 and 316 are austenitic stainless steels, both are non-<a href="are-stainless-steel-hinges-magnetic.html">magnetic</a>-ish, and both resist ordinary rust well. The difference is one ingredient: <strong>molybdenum</strong>. 316 adds roughly 2&ndash;3% of it, and molybdenum dramatically improves resistance to <em>chloride attack</em>, the specific kind of corrosion caused by salt and pool chemicals.</p>
 <p>Engineers measure this with a number called PREN (Pitting Resistance Equivalent Number). 304 lands around 18&ndash;20; 316 lands around 23&ndash;28. Higher is better in salt. That gap is the whole story.</p>
 
-<table class="spec" tabindex="0">
-<tr><th>Property</th><th>304 (A2 / 18-8)</th><th>316 (A4 / Marine)</th></tr>
-<tr><td>Chromium</td><td class="mono">~18%</td><td class="mono">~16&ndash;18%</td></tr>
-<tr><td>Nickel</td><td class="mono">~8%</td><td class="mono">~10&ndash;14%</td></tr>
-<tr><td>Molybdenum</td><td class="mono">none</td><td class="mono">~2&ndash;3%</td></tr>
-<tr><td>Chloride / salt resistance</td><td>Good</td><td>Excellent</td></tr>
-<tr><td>Best environment</td><td>Indoor &amp; inland outdoor</td><td>Coastal, marine, pool, chemical</td></tr>
-<tr><td>Relative cost</td><td class="mono">Baseline</td><td class="mono">~20&ndash;30% more</td></tr>
-</table>
+<table class="spec"><thead><tr><th>Property</th><th>304 (A2 / 18-8)</th><th>316 (A4 / Marine)</th></tr></thead><tbody><tr><td>Chromium</td><td class="mono" data-label="304 (A2 / 18-8)">~18%</td><td class="mono" data-label="316 (A4 / Marine)">~16&ndash;18%</td></tr><tr><td>Nickel</td><td class="mono" data-label="304 (A2 / 18-8)">~8%</td><td class="mono" data-label="316 (A4 / Marine)">~10&ndash;14%</td></tr><tr><td>Molybdenum</td><td class="mono" data-label="304 (A2 / 18-8)">none</td><td class="mono" data-label="316 (A4 / Marine)">~2&ndash;3%</td></tr><tr><td>Chloride / salt resistance</td><td data-label="304 (A2 / 18-8)">Good</td><td data-label="316 (A4 / Marine)">Excellent</td></tr><tr><td>Best environment</td><td data-label="304 (A2 / 18-8)">Indoor &amp; inland outdoor</td><td data-label="316 (A4 / Marine)">Coastal, marine, pool, chemical</td></tr><tr><td>Relative cost</td><td class="mono" data-label="304 (A2 / 18-8)">Baseline</td><td class="mono" data-label="316 (A4 / Marine)">~20&ndash;30% more</td></tr></tbody></table>
 
 <h2 id="where-304-fails">Where 304 fails</h2>
 <p>304 is excellent value and the right choice for most interior doors, cabinets, and outdoor hardware that is not exposed to salt. Its weak spot is chlorides. Within a few miles of an ocean, 304 starts to show <strong><a href="can-stainless-steel-rust.html">tea staining</a></strong>, a brown surface discoloration, and eventually small pits. The structure usually holds for a long time, but it stops looking like stainless.</p>
