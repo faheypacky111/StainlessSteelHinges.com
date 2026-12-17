@@ -330,7 +330,7 @@ table.assay:focus-visible,table.spec:focus-visible{outline:2px solid var(--accen
     else if(g2==='medium') notes.push('Two heavy hinges, or three for extra-tall gates.');
     if(g4==='yes') notes.push('Pool/safety gate: choose <strong>self-closing, self-latching</strong> hardware and verify your local pool-barrier code.');
     var big=type;
-    if(g4==='yes'){ big='Self-closing gate hinge'; notes[0]='Type: <strong>self-closing hinge</strong> rated for a '+g1+' gate, paired with a self-latching latch (base style: '+type.toLowerCase()+').'; }
+    if(g4==='yes'){ big='Self-closing gate hinge'; notes[0]='Type: <strong>self-closing hinge</strong> rated for a '+g1+' gate, paired with a self-latching gate latch (base style: '+type.toLowerCase()+').'; }
     if(g2==='light') notes.push('Two hinges are usually enough.');
     document.getElementById('abig').innerHTML = big;
     document.getElementById('adet').innerHTML = notes.map(function(n){return '\u2022 '+n;}).join('<br>');
