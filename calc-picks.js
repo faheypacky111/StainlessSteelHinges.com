@@ -1,7 +1,7 @@
 /* Matching hinge picks shown under the door hinge and door weight calculator results.
    Only products already vetted on this site. Prices are never shown. */
 (function(){
-  var T='?tag=stainlesshing-20';
+  var T='?tag=stainlesshi0b-20';
   var P={
     omansko:{n:'OMANSKO 304 Stainless Ball-Bearing Hinge, 3-1/2″, 5/8″ radius (3-pack)',u:'https://www.amazon.com/dp/B0D9PZL293',a:'B0D9PZL293',
       w:'304 stainless, ball-bearing, 3-1/2″ × 3-1/2″ with rounded corners. Match the corner shape of your old hinges.'},
