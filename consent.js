@@ -22,7 +22,7 @@
       +'@media(max-width:600px){#ssh-consent .btns{flex:1 1 100%}#ssh-consent button{flex:1}}';
     document.head.appendChild(css);
     var bar=document.createElement("div"); bar.id="ssh-consent"; bar.setAttribute("role","dialog"); bar.setAttribute("aria-label","Cookie consent");
-    bar.innerHTML='<div class="in"><p>We use cookies for analytics to understand how visitors use this site. Declining keeps analytics off. See our <a href="privacy.html">Privacy Policy</a>.</p>'
+    bar.innerHTML='<div class="in"><p>We use cookies for analytics to understand how visitors use this site. Declining means no analytics cookies are set. See our <a href="privacy.html">Privacy Policy</a>.</p>'
       +'<div class="btns"><button id="ssh-dec" type="button">Decline</button><button id="ssh-acc" type="button">Accept</button></div></div>';
     document.body.appendChild(bar);
     document.getElementById("ssh-acc").addEventListener("click",function(){rec("granted");});
